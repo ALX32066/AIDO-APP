@@ -28,10 +28,10 @@ AIDO is a next-generation smart healthcare assistant designed to bridge the gap 
 
 ## 📱 App Screenshots
 <div align="center">
-  <img src="screenshots/home.png" width="22%" alt="Home" />
-  <img src="screenshots/medication.png" width="22%" alt="Medication" />
-  <img src="screenshots/history.png" width="22%" alt="History Logs" />
-  <img src="screenshots/ai_scanner.png" width="22%" alt="AI Scanner" />
+  <img src="screenshots/home.jpeg" width="22%" alt="Home" />
+  <img src="screenshots/medication.jpeg" width="22%" alt="Medication" />
+  <img src="screenshots/history.jpeg" width="22%" alt="History Logs" />
+  <img src="screenshots/ai_scanner.jpeg" width="22%" alt="AI Scanner" />
 </div>
 
 <br>
