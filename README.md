@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="app/src/main/res/drawable-nodpi/ic3d_capsule.png" alt="AIDO Logo" width="120">
+  <img src="app/src/main/res/drawable/ic_app_logo_transparent.png" alt="AIDO Logo" width="120">
   
   # 💊 AIDO - Smart Healthcare Companion
 
@@ -28,11 +28,10 @@ AIDO is a next-generation smart healthcare assistant designed to bridge the gap 
 
 ## 📱 App Screenshots
 <div align="center">
-  <!-- TODO: Replace the 'src' links below with your actual screenshot image URLs or local paths like 'screenshots/home.png' -->
-  <img src="https://via.placeholder.com/250x520/e8f0fe/1a73e8.png?text=Home+Screen" width="22%" alt="Home" />
-  <img src="https://via.placeholder.com/250x520/e8f0fe/1a73e8.png?text=Medication" width="22%" alt="Medication" />
-  <img src="https://via.placeholder.com/250x520/e8f0fe/1a73e8.png?text=History+Logs" width="22%" alt="History Logs" />
-  <img src="https://via.placeholder.com/250x520/e8f0fe/1a73e8.png?text=AI+Scanner" width="22%" alt="AI Scanner" />
+  <img src="screenshots/home.png" width="22%" alt="Home" />
+  <img src="screenshots/medication.png" width="22%" alt="Medication" />
+  <img src="screenshots/history.png" width="22%" alt="History Logs" />
+  <img src="screenshots/ai_scanner.png" width="22%" alt="AI Scanner" />
 </div>
 
 <br>
